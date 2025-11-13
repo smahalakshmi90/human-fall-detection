@@ -20,14 +20,14 @@ int main(int argc, char *argv[])
         cout << "!!! Input video could not be opened" << endl;
         
     }
-    double dWidth = input_cap.get(CV_CAP_PROP_FRAME_WIDTH); //get the width of frames of the video
-    double dHeight = input_cap.get(CV_CAP_PROP_FRAME_HEIGHT); //get the height of frames of the video
+    double dWidth = input_cap.get(CAP_PROP_FRAME_WIDTH); //get the width of frames of the video
+    double dHeight = input_cap.get(CAP_PROP_FRAME_HEIGHT); //get the height of frames of the video
     
     cout << "Frame size : " << dWidth << " x " << dHeight << endl;
-    double fps = input_cap.get(CV_CAP_PROP_FPS);
-    cout << "Frames per second using video.get(CV_CAP_PROP_FPS) : " << fps << endl;
+    double fps = input_cap.get(CAP_PROP_FPS);
+    cout << "Frames per second using video.get(CAP_PROP_FPS) : " << fps << endl;
     
-    namedWindow("Frame",CV_WINDOW_AUTOSIZE);
+    namedWindow("Frame",WINDOW_AUTOSIZE);
     
     // Setup output video
     VideoWriter output_cap(dest, input_cap.get(CAP_PROP_FOURCC), input_cap.get(CAP_PROP_FPS), Size(input_cap.get(CAP_PROP_FRAME_WIDTH), input_cap.get(CAP_PROP_FRAME_HEIGHT)));

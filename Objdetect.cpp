@@ -133,7 +133,7 @@ void processVideo(char* videoFilename, int train) {
         
         // Find contours
         vector<vector<Point>> contours;
-        findContours(fgMaskMOG2.clone(), contours, CV_RETR_TREE, CV_CHAIN_APPROX_SIMPLE);
+        findContours(fgMaskMOG2.clone(), contours, RETR_TREE, CHAIN_APPROX_SIMPLE);
         
         if (!contours.empty())
         {
