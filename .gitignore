@@ -1,0 +1,56 @@
+# Compiled binaries and libraries
+*.dylib
+*.so
+*.dll
+*.a
+*.lib
+
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+bin/
+obj/
+.vs/
+.vscode/
+
+# Video files (large files)
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+# Image outputs
+output_MOG_*.png
+*.jpg
+*.jpeg
+*.png
+
+# Generated files
+video-*.avi
+*.yml
+*.xml
+
+# IDE files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.log
+
