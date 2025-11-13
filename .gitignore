@@ -54,3 +54,7 @@ Makefile
 *.tmp
 *.log
 
+# Documentation files
+*.docx
+*.doc
+
